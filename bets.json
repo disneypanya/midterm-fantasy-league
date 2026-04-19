@@ -1,0 +1,34 @@
+{
+  "players": ["Ten", "Disney", "Ice", "Kevin", "Sirat", "Yiheng", "Aaron", "Phillips"],
+  "bets": [
+    {
+      "type": "ExactRank",
+      "player": "Ten",
+      "subject": "Calculus II",
+      "predictedRank": 1,
+      "pointsAwarded": 2
+    },
+    {
+      "type": "HeadToHead",
+      "player1": "Disney",
+      "subject1": "English",
+      "player2": "Ice",
+      "subject2": "English",
+      "predictedWinner": "Disney",
+      "pointsAwarded": 4
+    },
+    {
+      "type": "OverUnder",
+      "metricType": "B_PLUS_COUNT",
+      "subject": "Physics",
+      "targetValue": 2.5,
+      "betOver": true,
+      "pointsAwarded": 3
+    },
+    {
+      "type": "Ladder",
+      "subject": "Physics II",
+      "predictedOrder": ["Ten", "Kevin", "Ice", "Disney", "Sirat", "Yiheng", "Aaron", "Phillips"]
+    }
+  ]
+}
